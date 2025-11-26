@@ -1,0 +1,28 @@
+.pro{
+    max-width: 1200px;
+    margin-left: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+.pro-img{
+    width: 250px;
+    height: 250px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d59a9a;
+}
+.pro-img img{
+    width: 170px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.pro-title h6{
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 35px;
+    color: black;
+}
